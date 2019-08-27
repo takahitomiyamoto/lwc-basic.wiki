@@ -26,7 +26,7 @@
 
 ## Visual Studio Code のインストール
 
-次の単元を通して、Visual Studio Code をインストールしましょう。
+次の単元を通して、Visual Studio Code (VS Code) をインストールしましょう。
 
 - [Visual Studio Code の使用開始](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/start-vscode)
 
@@ -71,5 +71,5 @@ Trailhead サイトから Trailhead Playground を起動する際にはログイ
 <--
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
 -->
