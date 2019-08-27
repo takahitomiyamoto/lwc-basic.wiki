@@ -26,7 +26,7 @@
 
 ## Visual Studio Code のインストール
 
-次の単元を通して、Visual Studio Code (VS Code) をインストールしましょう。
+次の単元を通して、Salesforce の IDE（統合開発環境）として利用できる Visual Studio Code（VS Code）をインストールしましょう。
 
 - [Visual Studio Code の使用開始](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/start-vscode)
 

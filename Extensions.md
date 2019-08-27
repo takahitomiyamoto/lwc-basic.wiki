@@ -1,4 +1,4 @@
-# Salesforce IDE（統合開発環境）の続き
+# Salesforce IDE の続き
 
 ## VS Code 拡張機能の追加
 
