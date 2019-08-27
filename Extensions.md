@@ -20,6 +20,14 @@
 
     		あ　　　　あ
 
+## Prettier config
+
+## ESLint config
+
+## Whitespace+ config
+
+## settings.json
+
 <--
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/Prerequisite)
 |
