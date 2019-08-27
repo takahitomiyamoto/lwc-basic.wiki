@@ -41,7 +41,7 @@
 進めているうちに Trailhead Playground を作成する手順が出てきますが、前の単元で作成済みのものを起動して進めてください。
 まだ作成中の場合はしばらく待ってください。
 
-## Trailhead Playground のログインパスワードリセット
+### Trailhead Playground のログインパスワードリセット
 
 Trailhead サイトから Trailhead Playground を起動する際にはログインパスワードが不要です。
 しかし、Trailhead サイト以外から Trailhead Playground へログインしたい場合には、ログイン ID とパスワードが必要です。
