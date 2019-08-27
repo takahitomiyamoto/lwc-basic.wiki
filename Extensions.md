@@ -28,6 +28,8 @@
 
 ## settings.json
 
+---
+
 <--
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/Prerequisite)
 |
