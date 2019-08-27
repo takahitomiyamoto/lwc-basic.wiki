@@ -22,13 +22,17 @@
 
 最後に Quiz があるので理解度をチェックしてみてください。
 
-# Visual Studio Code
+# Salesforce IDE（統合開発環境）
 
-次の単元を通して、Salesforce の IDE（統合開発環境）をインストールしましょう。
+## Visual Studio Code のインストール
+
+次の単元を通して、Visual Studio Code をインストールしましょう。
 
 - [Visual Studio Code の使用開始](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/start-vscode)
 
 最後に「ステップを確認」のセクションがあるので、後続の手順で使うために Trailhead Playground を作成しておきましょう。
+
+## Salesforce CLI と Salesforce Extension Pack のインストール
 
 次の単元を通して、Salesforce CLI と Salesforce Extension Pack をインストールしましょう。
 
@@ -37,7 +41,7 @@
 進めているうちに Trailhead Playground を作成する手順が出てきますが、前の単元で作成済みのものを起動して進めてください。
 まだ作成中の場合はしばらく待ってください。
 
-## Trailhead Playground のログインパスワードリセット後の対応
+## Trailhead Playground のログインパスワードリセット
 
 Trailhead サイトから Trailhead Playground を起動する際にはログインパスワードが不要です。
 しかし、Trailhead サイト以外から Trailhead Playground へログインしたい場合には、ログイン ID とパスワードが必要です。
@@ -56,18 +60,11 @@ Trailhead サイトから Trailhead Playground を起動する際にはログイ
    - メモしたユーザ名とパスワードを入力して「ログイン」をクリックする。
    - 「携帯電話を登録」画面が表示された場合は、「電話を登録しません」をクリックする。
 
+## Salesforce IDE の動作確認
+
 次の単元を通して、IDE の動作確認をしてみましょう。
 
 - [Salesforce 開発での Visual Studio Code の使用](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/use-vscode-for-salesforce)
-
-# Visual Studio Code
-
-Visual Studio Code を利用して Salesforce の IDE（統合開発環境）をセットアップしましょう。
-すでにセットアップ済みの場合（あるいは時間がない場合）は、次のセクションへ。
-
-1. [Get Started with Visual Studio Code](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/start-vscode)
-1. [Make Visual Studio Code Salesforce Ready](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/vscode-salesforce-ready)
-1. [Use Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/use-vscode-for-salesforce)
 
 ---
 
