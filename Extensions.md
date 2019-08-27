@@ -1,4 +1,6 @@
-# VS Code 拡張機能の追加
+# Salesforce IDE（統合開発環境）の続き
+
+## VS Code 拡張機能の追加
 
 さきほど VS Code の拡張機能の Salesforce Extension Pack をインストールしましたが、他にも開発に欠かせない拡張機能が豊富にあります。
 次の拡張機能をぜひインストールしましょう。
