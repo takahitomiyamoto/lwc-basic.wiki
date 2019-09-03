@@ -1,5 +1,6 @@
 - [Home](https://github.com/takahitomiyamoto/lwc-basic/wiki)
   - [Prerequisite](https://github.com/takahitomiyamoto/lwc-basic/wiki/Prerequisite)
+    - [Extensions](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
   - [Warm-up](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
   - [Exercises](https://github.com/takahitomiyamoto/lwc-basic/wiki/Exercises)
     - [Beginner Lv. 1](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-1)
