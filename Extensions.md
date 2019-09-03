@@ -7,7 +7,7 @@
 
 | No. | 今回必須 | 名前 　                   | 内容 |
 | :-- | :-------: | :------------------------ | :--- |
-| 1   | Y        | Bracket Pair Colorizer    | 括弧のペアを色付きで把握することができる |
+| 1   | Y        | Bracket Pair Colorizer    | 括弧のペアを色付きで把握できるので見やすい |
 | 2   | Y        | Codey Midnight            |      |
 | 4   | Y        | Path Autocomplete         |      |
 | 5   | Y        | Prettier - Code formatter |      |
