@@ -6,8 +6,8 @@
 ぜひインストールしましょう。
 
 | No. | 今回必須 | 名前 　                   | 内容 |
-| :-- | :------- | :------------------------ | :--- |
-| 1   | Y        | Bracket Pair Colorizer    |      |
+| :-- | :-------： | :------------------------ | :--- |
+| 1   | Y        | Bracket Pair Colorizer    | 括弧のペアを色付きで把握することができる |
 | 2   | Y        | Codey Midnight            |      |
 | 4   | Y        | Path Autocomplete         |      |
 | 5   | Y        | Prettier - Code formatter |      |
@@ -15,13 +15,13 @@
 | 7   | Y        | Trailing Spaces           |      |
 | 8   | Y        | Whitespace+               |      |
 | 9   | Y        | XML                       |      |
-| 10  |          | GitHistory                |
-| 11  |          | GitHub Pull Requests      |
-| 12  |          | Git Lens                  |
-| 13  |          | JSON Tools                |
-| 14  |          | Live HTML Previewer       |
-| 15  |          | Live Share                |
-| 16  |          | Rainbow CSV               |
+| 10  |          | GitHistory                |      |
+| 11  |          | GitHub Pull Requests      |      |
+| 12  |          | Git Lens                  |      |
+| 13  |          | JSON Tools                |      |
+| 14  |          | Live HTML Previewer       |      |
+| 15  |          | Live Share                |      |
+| 16  |          | Rainbow CSV               |      |
 
 ---
 
