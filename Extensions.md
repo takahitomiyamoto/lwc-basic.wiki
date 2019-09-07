@@ -28,10 +28,12 @@
 ## ユーザ設定
 
 インストールした拡張機能の各種設定を有効化しましょう。
-キーボードのショートカットで settings.json を開きます。
+次のキーボードのショートカットで Settings を開き、右上のアイコン「Open Settings (JSON)」をクリックします。
 
-- Mac: command + ,
-- Win: Ctrl + ,
+- Mac : command + ,
+- Windows : Ctrl + ,
+
+以下の JSON を貼り付けて保存しましょう。
 
 ```json
 {
