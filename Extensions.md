@@ -27,6 +27,12 @@
 
 ## ユーザ設定
 
+インストールした拡張機能の各種設定を有効化しましょう。
+キーボードのショートカットで settings.json を開きます。
+
+- Mac: command + ,
+- Win: Ctrl + ,
+
 ```json
 {
   "salesforcedx-vscode-apex.enable-semantic-errors": false,
