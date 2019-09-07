@@ -35,10 +35,6 @@
 - 「戻る」をクリックする。
 - 右上に「Hello, World!」と表示されていることを確認する。
 
-# 出典
-
-- [Hello World Lightning Web コンポーネントの作成](https://trailhead.salesforce.com/ja/content/learn/projects/quick-start-lightning-web-components/create-a-hello-world-lightning-web-component)
-
 ---
 
 <--
