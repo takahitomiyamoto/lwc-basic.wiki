@@ -1,6 +1,6 @@
 # Java の設定
 
-Apex の入力補完機能を使うためには、Java の Runtime のパスを salesforcedx-vscode-apex.java.home に設定する必要があります。
+Apex の入力補完機能を使うためには、Java の Runtime のパスを settings.json の salesforcedx-vscode-apex.java.home に設定する必要があります。
 まだ Java をインストールしていない場合は、AdoptOpenJDK をインストールしましょう。
 
 - [手順](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/java-setup)
