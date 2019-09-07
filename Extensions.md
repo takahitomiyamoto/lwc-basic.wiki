@@ -25,85 +25,52 @@
 | 16  |      | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)                     | CSV のカラムごとに色付けしてくれる                   |
 | 17  |      | [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)                                   | XML のタグを入力補完してくれる                       |
 
-### Whitespace+ の設定
+## ユーザ設定
 
 ```json
 {
-  "mode": "trailing",
-  "autoStart": true,
-  "refreshRate": 100,
-  "elements": [
-    {
-      "name": "space",
-      "enabled": true,
-      "pattern": "\\s",
-      "style": {
-        "borderWidth": "1px",
-        "borderRadius": "2px",
-        "borderStyle": "solid",
-        "light": {
-          "backgroundColor": "rgba(58, 70, 101, 0.3)",
-          "borderColor": "rgba(58, 70, 101, 0.4)"
-        },
-        "dark": {
-          "backgroundColor": "rgba(117, 141, 203, 0.3)",
-          "borderColor": "rgba(117, 141, 203, 0.4)"
-        }
-      }
-    },
-    {
-      "name": "tab",
-      "enabled": true,
-      "pattern": "\\t",
-      "style": {
-        "borderWidth": "1px",
-        "borderRadius": "2px",
-        "borderStyle": "solid",
-        "light": {
-          "backgroundColor": "rgba(170, 53, 53, 0.3)",
-          "borderColor": "rgba(170, 53, 53, 0.4)"
-        },
-        "dark": {
-          "backgroundColor": "rgba(223, 97, 97, 0.3)",
-          "borderColor": "rgba(223, 97, 97, 0.4)"
-        }
-      }
-    },
-    {
-      "name": "newline",
-      "enabled": true,
-      "pattern": "\\n",
-      "style": {
-        "borderWidth": "1px",
-        "borderRadius": "2px",
-        "borderStyle": "solid",
-        "light": {
-          "borderColor": "rgba(38, 150, 38, 0.3)"
-        },
-        "dark": {
-          "borderColor": "rgba(85, 215, 85, 0.4)"
-        }
-      }
-    },
-    {
-      "name": "trailing",
-      "enabled": "unlessCursorAtEndOfPattern",
-      "pattern": "[^\\S\\r\\n]+$",
-      "style": {
-        "borderWidth": "1px",
-        "borderRadius": "2px",
-        "borderStyle": "solid",
-        "light": {
-          "backgroundColor": "rgba(58, 70, 101, 0.3)",
-          "borderColor": "rgba(58, 70, 101, 0.4)"
-        },
-        "dark": {
-          "backgroundColor": "rgba(117, 141, 203, 0.3)",
-          "borderColor": "rgba(117, 141, 203, 0.4)"
-        }
-      }
-    }
-  ]
+  "salesforcedx-vscode-apex.enable-semantic-errors": false,
+  "salesforcedx-vscode-apex.enable-sobject-refresh-on-startup": false,
+  "salesforcedx-vscode-core.orgBrowser.enabled": true,
+  "salesforcedx-vscode-core.retrieve-test-code-coverage": true,
+  "salesforcedx-vscode-core.show-cli-success-msg": false,
+  "salesforcedx-vscode-core.telemetry.enabled": false,
+  "salesforcedx-vscode-lightning.activationMode": "autodetect",
+  "salesforcedx-vscode-lightning.showLightningExplorer": true,
+  "apexPMD.enableCache": true,
+  "apexPMD.commandBufferSize": 64,
+  "apexPMD.priorityErrorThreshold": 1,
+  "apexPMD.priorityWarnThreshold": 3,
+  "apexPMD.rulesets": ["default"],
+  "apexPMD.runOnFileOpen": true,
+  "apexPMD.runOnFileSave": true,
+  "apexPMD.showErrors": true,
+  "apexPMD.showStdErr": true,
+  "apexPMD.showStdOut": true,
+  "editor.fontSize": 14,
+  "editor.formatOnSave": true,
+  "editor.minimap.enabled": false,
+  "editor.mouseWheelZoom": true,
+  "editor.renderWhitespace": "all",
+  "editor.tabSize": 2,
+  "editor.suggestSelection": "first",
+  "files.trimTrailingWhitespace": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "window.zoomLevel": 0,
+  "workbench.colorTheme": "Codey Midnight",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
 ```
 
