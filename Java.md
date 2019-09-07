@@ -5,7 +5,7 @@ Apex コードの入力補完など、Apex に関する拡張機能を使うた�
 
 - [手順](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/java-setup)
 
-## 例
+## settings.json の例
 
 ### MacOS
 
