@@ -34,6 +34,8 @@
 
 以下の JSON を貼り付けて保存しましょう。
 
+## settings.json
+
 ```json
 {
   "salesforcedx-vscode-apex.enable-semantic-errors": false,
@@ -128,7 +130,7 @@
 
 # ESLint 設定
 
-「VSCodeQuickstart」プロジェクトのルートには次のファイルを新規作成しましょう。
+「VSCodeQuickstart」プロジェクトのルートには存在していないので、次のファイルを新規作成しましょう。
 
 ## .eslintrc.json ファイル
 
