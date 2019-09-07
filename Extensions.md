@@ -5,24 +5,24 @@
 さきほど VS Code の拡張機能の Salesforce Extension Pack をインストールしましたが、他にも開発に欠かせない拡張機能が豊富に存在します。
 ぜひインストールしましょう。
 
-| No. | 必須 | 名前                                                                                                           | オススメポイント                        |
-| :-- | :--: | :------------------------------------------------------------------------------------------------------------- | :-------------------------------------- |
-| 1   |  Y   | [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer) | 括弧のペアを色付きで把握できる          |
-| 2   |  Y   | [Codey Midnight](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight)                | Salesforce 開発にぴったりのダークテーマ |
-| 3   |  Y   | [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)        | コードを綺麗に整形してくれる            |
-| 4   |  Y   | [Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces)              | 余分なスペースを削除してくれる          |
-| 5   |  Y   | Whitespace+                                                                                                    |                                         |
-| 6   |  Y   | XML                                                                                                            |                                         |
-| 7   |      | [Codey High Noon](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-high-noon)              | Salesforce 開発にぴったりのライトテーマ |
-| 8   |      | GitHistory                                                                                                     |                                         |
-| 9   |      | GitHub Pull Requests                                                                                           |                                         |
-| 10  |      | Git Lens                                                                                                       |                                         |
-| 11  |      | JSON Tools                                                                                                     |                                         |
-| 12  |      | Live HTML Previewer                                                                                            |                                         |
-| 13  |      | Live Share                                                                                                     |                                         |
-| 14  |      | Path Autocomplete                                                                                              | モジュールをインポートする際に便利      |
-| 15  |      | Rainbow CSV                                                                                                    |                                         |
-| 16  |      | Todo Tree                                                                                                      | TODO コメントを一覧化できる             |
+| No. | 必須 | 名前                                                                                                           | オススメポイント                         |
+| :-- | :--: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
+| 1   |  Y   | [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer) | 括弧のペアを色付きで把握できる           |
+| 2   |  Y   | [Codey Midnight](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-midnight)                | Salesforce 開発にぴったりのダークテーマ  |
+| 3   |  Y   | [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)        | コードを綺麗に整形してくれる             |
+| 4   |  Y   | [Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces)              | 余分なスペースを削除してくれる           |
+| 5   |  Y   | XML                                                                                                            |                                          |
+| 6   |  Y   | [zenkaku](https://marketplace.visualstudio.com/items?itemName=mosapride.zenkaku)                               | 余分な全角スペースをハイライトしてくれる |
+| 7   |      | [Codey High Noon](https://marketplace.visualstudio.com/items?itemName=salesforce.codey-high-noon)              | Salesforce 開発にぴったりのライトテーマ  |
+| 8   |      | GitHistory                                                                                                     |                                          |
+| 9   |      | GitHub Pull Requests                                                                                           |                                          |
+| 10  |      | Git Lens                                                                                                       |                                          |
+| 11  |      | JSON Tools                                                                                                     |                                          |
+| 12  |      | Live HTML Previewer                                                                                            |                                          |
+| 13  |      | Live Share                                                                                                     |                                          |
+| 14  |      | Path Autocomplete                                                                                              | モジュールをインポートする際に便利       |
+| 15  |      | Rainbow CSV                                                                                                    |                                          |
+| 16  |      | Todo Tree                                                                                                      | TODO コメントを一覧化できる              |
 
 ### Whitespace+ の設定
 
