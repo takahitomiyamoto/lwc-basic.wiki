@@ -3,7 +3,6 @@
     - [Extensions](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
     - [Java](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
     - [Node](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
-    - [Configs](https://github.com/takahitomiyamoto/lwc-basic/wiki/Configs)
     - [Remote Development](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
   - [Warm-up](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
   - [Exercises](https://github.com/takahitomiyamoto/lwc-basic/wiki/Exercises)
