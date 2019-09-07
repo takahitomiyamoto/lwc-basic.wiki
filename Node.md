@@ -23,6 +23,8 @@ npm -v
 
 いま VS Code で開いている「VSCodeQuickstart」プロジェクトのルートに「package.json」ファイルを新規作成してください。
 
+### package.json
+
 ```json
 {
   "name": "vscode-quickstart",
@@ -61,6 +63,10 @@ npm -v
   }
 }
 ```
+
+## モジュールのバージョンアップ
+
+以下のコマンドを実行して、モジュールのバージョンを最新化しましょう。
 
 ```sh
 npm install --save-dev --save-exact \
