@@ -7,9 +7,11 @@
 - force-app > main > default > lwc フォルダを右クリックする。
 - 「SFDX: Create Lightning Web Component」をクリックする。
 - 名前として「helloWorld」を入力して Enter を押下する。
+- 格納場所として「force-app/main/default/lwc」を洗濯してEnterを押下する。
 - 次のコードを書く。
 
-##
+##　helloWorld.html
+
 
 ---
 
