@@ -78,5 +78,5 @@ prettier-plugin-apex
 <--
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Configs)
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
 -->

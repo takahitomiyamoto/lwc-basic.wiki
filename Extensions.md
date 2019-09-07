@@ -81,6 +81,78 @@
 }
 ```
 
+# Prettier 設定
+
+「VSCodeQuickstart」プロジェクトのルートに既に自動生成されているファイルの中身を以下で置き換えましょう。
+
+## .prettierrc
+
+```json
+{
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": true,
+  "quoteProps": "as-needed",
+  "jsxSingleQuote": true,
+  "trailingComma": "none",
+  "bracketSpacing": false,
+  "jsxBracketSameLine": false,
+  "arrowParens": "always",
+  "htmlWhitespaceSensitivity": "css",
+  "endOfLine": "auto",
+  "overrides": [
+    {
+      "files": "**/lwc/**/*.html",
+      "options": { "parser": "lwc" }
+    },
+    {
+      "files": "*.{cmp,page,component}",
+      "options": { "parser": "html" }
+    }
+  ]
+}
+```
+
+## .prettierignore
+
+```
+# List files or directories below to ignore them when running prettier
+# More information: https://prettier.io/docs/en/ignore.html
+#
+
+**/staticresources/**
+.sfdx
+```
+
+# ESLint 設定
+
+「VSCodeQuickstart」プロジェクトのルートには次のファイルを新規作成しましょう。
+
+## .eslintrc.json ファイル
+
+```json
+{
+  "plugins": ["@salesforce/eslint-plugin-aura"],
+  "extends": [
+    "@salesforce/eslint-config-lwc/recommended",
+    "plugin:@salesforce/eslint-plugin-aura/recommended"
+  ]
+}
+```
+
+## .eslintignore ファイル
+
+```
+**/lwc/**/*.css
+**/lwc/**/*.html
+**/lwc/**/*.json
+**/lwc/**/*.svg
+**/lwc/**/*.xml
+.sfdx
+```
+
 ---
 
 <--
