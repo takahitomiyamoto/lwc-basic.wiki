@@ -8,7 +8,7 @@ VS Code の Remote Development 機能を使うことで、ここまでの環境�
 ---
 
 <--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Settings)
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Configs)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
 -->
