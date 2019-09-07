@@ -25,8 +25,8 @@ Lightning Web Components を基礎から学習していきましょう。
 
 ---
 
-<--
+:point_left:
 前に戻る
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Prerequisite)
--->
+:point_right:
