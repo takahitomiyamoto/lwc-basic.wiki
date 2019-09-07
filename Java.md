@@ -11,6 +11,7 @@ Apex コードの入力補完など、Apex に関する拡張機能を使うた�
 
 ```json
 {
+  （一番下に）
   "salesforcedx-vscode-apex.java.home": "/Library/Java/JavaVirtualMachines/adoptopenjdk-11.jdk/Contents/Home"
 }
 ```
@@ -19,6 +20,7 @@ Apex コードの入力補完など、Apex に関する拡張機能を使うた�
 
 ```json
 {
+  （一番下に）
   "salesforcedx-vscode-apex.java.home": "C:\\Program Files\\AdoptOpenJDK\\jdk-11.0.3.7-hotspot"
 }
 ```
