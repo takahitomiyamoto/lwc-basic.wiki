@@ -1,6 +1,6 @@
 # Java の設定
 
-Apex の入力補完機能を使うためには、Java の Runtime のパスを settings.json の salesforcedx-vscode-apex.java.home に設定する必要があります。
+Apex コードの入力補完など、Apex に関する拡張機能を使うためには、Java の Runtime のパスを settings.json の salesforcedx-vscode-apex.java.home に設定する必要があります。
 まだ Java をインストールしていない場合は、AdoptOpenJDK をインストールしましょう。
 
 - [手順](https://forcedotcom.github.io/salesforcedx-vscode/articles/getting-started/java-setup)
@@ -28,5 +28,5 @@ Apex の入力補完機能を使うためには、Java の Runtime のパスを 
 <--
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Configs)
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
 -->

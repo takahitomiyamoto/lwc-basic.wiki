@@ -2,7 +2,7 @@
 
 ## Prettier Config
 
-いま VS Code で開いている「VSCodeQuickstart」プロジェクトのルートに .prettierrc ファイルがすでに自動生成されているはずです。
+「VSCodeQuickstart」プロジェクトのルートに .prettierrc ファイルがすでに自動生成されているはずです。
 このファイルの中身を以下で置き換えましょう。
 
 ```json
@@ -33,12 +33,35 @@
 }
 ```
 
-## ESLint config
+## ESLint Config
+
+.eslintrc.json ファイル
+
+```json
+{
+  "plugins": ["@salesforce/eslint-plugin-aura"],
+  "extends": [
+    "@salesforce/eslint-config-lwc/recommended",
+    "plugin:@salesforce/eslint-plugin-aura/recommended"
+  ]
+}
+```
+
+.eslintignore ファイル
+
+```
+**/lwc/**/*.css
+**/lwc/**/*.html
+**/lwc/**/*.json
+**/lwc/**/*.svg
+**/lwc/**/*.xml
+.sfdx
+```
 
 ---
 
 <--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
 -->
