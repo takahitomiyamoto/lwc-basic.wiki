@@ -19,9 +19,10 @@
 | 12  |      | [JSON Tools](https://marketplace.visualstudio.com/items?itemName=eriklynd.json-tools)                          | JSON の pretty/minify を実行できる                   |
 | 13  |      | [Live HTML Previewer](https://marketplace.visualstudio.com/items?itemName=hdg.live-html-previewer)             | HTML をプレビューできる                              |
 | 14  |      | [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare)                   | リアルタイムにコードを共有して共同作業できる         |
-| 15  |      | [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)            | モジュールのインポートを入力補完してくれる           |
-| 16  |      | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)                     | CSV のカラムごとに色付けしてくれる                   |
-| 17  |      | [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)                                   | XML のタグを入力補完してくれる                       |
+| 15  |      | [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)                   | ログに色付けしてくれる                               |
+| 16  |      | [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)            | モジュールのインポートを入力補完してくれる           |
+| 17  |      | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)                     | CSV のカラムごとに色付けしてくれる                   |
+| 18  |      | [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)                                   | XML のタグを入力補完してくれる                       |
 
 # ユーザ設定
 
