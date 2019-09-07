@@ -26,7 +26,7 @@ Apex の入力補完機能を使うためには、Java の Runtime のパスを 
 ---
 
 <--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/Extensions)
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Settings)
 -->
