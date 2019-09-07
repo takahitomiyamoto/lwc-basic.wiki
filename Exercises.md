@@ -15,8 +15,8 @@
 
 ---
 
-<--
+:point_left:
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-1)
--->
+:point_right:

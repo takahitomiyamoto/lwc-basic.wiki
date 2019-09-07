@@ -157,8 +157,8 @@
 
 ---
 
-<--
+:point_left:
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Prerequisite)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
--->
+:point_right:

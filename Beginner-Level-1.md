@@ -34,8 +34,8 @@
 
 ---
 
-<--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
+:point_left:
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Exercises)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Exercises)
--->
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-2)
+:point_right:

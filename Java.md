@@ -27,8 +27,8 @@ Apex コードの入力補完など、Apex に関する拡張機能を使うた�
 
 ---
 
-<--
+:point_left:
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
--->
+:point_right:

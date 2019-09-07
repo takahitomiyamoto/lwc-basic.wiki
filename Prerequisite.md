@@ -68,8 +68,8 @@ Trailhead サイトから Trailhead Playground を起動する際にはログイ
 
 ---
 
-<--
+:point_left:
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
--->
+:point_right:
