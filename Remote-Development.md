@@ -1,4 +1,4 @@
-# オプション: Remote Development
+# 【オプション】 Remote Development
 
 VS Code の Remote Development 機能を使うことで、ここまでの環境構築をほぼ自動で行うことができます。
 興味があれば後日ぜひチャレンジしてみてください。
