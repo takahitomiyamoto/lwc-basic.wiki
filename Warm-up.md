@@ -10,7 +10,7 @@
 - 格納場所として「force-app/main/default/lwc」を洗濯してEnterを押下する。
 - 次のコードを書く。
 
-##　helloWorld.html
+## helloWorld.html
 
 
 ---
