@@ -1,6 +1,4 @@
-# Salesforce IDE の続き
-
-## VS Code 拡張機能の追加
+# VS Code 拡張機能の追加
 
 さきほど VS Code の拡張機能の Salesforce Extension Pack をインストールしましたが、他にも開発に欠かせない拡張機能が豊富に存在します。
 ぜひインストールしましょう。
@@ -25,12 +23,12 @@
 | 16  |      | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)                     | CSV のカラムごとに色付けしてくれる                   |
 | 17  |      | [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)                                   | XML のタグを入力補完してくれる                       |
 
-## ユーザ設定
+# ユーザ設定
 
 インストールした拡張機能の各種設定を有効化しましょう。
 次のキーボードのショートカットで Settings を開き、右上のアイコン「Open Settings (JSON)」をクリックします。
 
-- Mac : command + ,
+- MacOS : command + ,
 - Windows : Ctrl + ,
 
 以下の JSON を貼り付けて保存しましょう。
@@ -85,7 +83,7 @@
 ---
 
 <--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/Prerequisite)
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Prerequisite)
 |
 [次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
 -->

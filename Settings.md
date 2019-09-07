@@ -13,7 +13,7 @@
 ---
 
 <--
-[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/Java)
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Warm-up)
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
 -->
