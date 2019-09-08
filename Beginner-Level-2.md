@@ -5,7 +5,11 @@
 # 問題
 
 - コンポーネント名: myFirstWebComponent
-- 次のデータを反復処理で表示させてください。
+- lightning-card にヘッダーを追加してください。
+  - タイトル: ContactInformation
+  - アイコン名: custom:custom14
+- 次のデータを配列で定義してください。
+  - レコード変数: contacts
 
 | Id  | Name          | Title             |
 | :-- | :------------ | :---------------- |
@@ -13,6 +17,8 @@
 | 2   | Michael Jones | VP of Sales       |
 | 3   | Jennifer Wu   | CEO               |
 
+- 反復処理で表示させてください。周りに余白も追加してください。
+  - 余白: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
 - 表示例:
 
 ```csv
@@ -24,11 +30,6 @@ Jennifer Wu, CEO
 - 取引先レコードを新規作成し、そのレコードページの右上に配置してください。
   - 取引先名: Component Developers
 
-* lightning-card にヘッダーを追加してください。
-  - タイトル: HelloWorld
-  - アイコン名: custom:custom14
-* 「Hello, World!」の周りに余白を追加してください。
-  - 余白をつける方法: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
 * 「Hello, World!」の下に入力フォームを追加してください。
   - 利用するタグ: lightning-input
   - ラベル: Name
@@ -66,6 +67,13 @@ Jennifer Wu, CEO
 - デフォルトのまま「次へ」 > 「保存」をクリックする。
 - 「戻る」をクリックする。
 - 右上に「ContactInformation」が表示されていることを確認する。
+
+# Open Questions
+
+myFirstWebComponent.js にて contacts に @track がついています。
+
+1. 仮に @track を外しても特に問題なく動作します。なぜでしょうか？
+1. 今回はあえて @track がついています。なぜだと思いますか？
 
 # 出典
 

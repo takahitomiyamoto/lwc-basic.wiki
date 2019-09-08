@@ -9,7 +9,7 @@
   - タイトル: HelloWorld
   - アイコン名: custom:custom14
 - 「Hello, World!」の周りに余白を追加してください。
-  - 余白をつける方法: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
+  - 余白: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
 - 「Hello, World!」の下に入力フォームを追加してください。
   - 利用するタグ: lightning-input
   - ラベル: Name
