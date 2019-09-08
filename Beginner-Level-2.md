@@ -50,7 +50,7 @@ Jennifer Wu, CEO
 
   > [myFirstWebComponent.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-2/lwc/myFirstWebComponent/myFirstWebComponent.js)
 
-  > [myFirstWebComponent.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-2/lwc/myFirstWebComponent/myFirstWebComponentΩ.js-meta.xml)
+  > [myFirstWebComponent.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-2/lwc/myFirstWebComponent/myFirstWebComponent.js-meta.xml)
 
 - ファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
