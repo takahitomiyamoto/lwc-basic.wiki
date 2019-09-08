@@ -8,6 +8,8 @@
 - コンポーネント名: helloWorld
 - ホームページの右上に配置してください。
 
+![answer_warm-up.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_warm-up.png)
+
 # 解答
 
 - force-app > main > default > lwc フォルダを右クリックする。
@@ -35,7 +37,6 @@
 - 「戻る」をクリックする。
 - 右上に「Hello, World!」と表示されていることを確認する。
 
-![answer_warm-up.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_warm-up.png)
 ---
 
 :point_left:
