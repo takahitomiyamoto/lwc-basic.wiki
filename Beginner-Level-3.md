@@ -11,7 +11,7 @@
   - 値: 表示している取引先レコードに紐づくすべての取引先責任者レコード
   - 利用する Apex メソッド: ContactController クラスの getContacts メソッド
 
-- Salesforce のデータベースからデータを取得するためには Apex クラスを書く必要があります。
+- Salesforce のデータベースから異なるオブジェクトデータを取得するためには Apex クラスを書く必要があります。
 
   - クラス名: ContactController
 
@@ -53,7 +53,9 @@
 
 - それぞれの取引先責任者データが表示されていることを確認する。
 
-# Open Questions
+# Discussions
+
+1. recordId に @api が付与されています。なぜでしょうか。
 
 ---
 
