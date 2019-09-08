@@ -32,7 +32,7 @@
 
 # 解答
 
-- 次のように修正する。
+- 次のようにコードを修正する。
 
   > [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-1/lwc/helloWorld/helloWorld.html)
 

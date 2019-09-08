@@ -12,7 +12,7 @@
 
 - 次のデータを配列で定義してください。
 
-  - レコード変数: contacts
+  - 変数名: contacts
 
 | Id  | Name          | Title             |
 | :-- | :------------ | :---------------- |
@@ -44,7 +44,7 @@ Jennifer Wu, CEO
 - 「SFDX: Create Lightning Web Component」をクリックする。
 - 名前として「myFirstWebComponent」を入力して Enter を押下する。
 - 格納場所として「force-app/main/default/lwc」を選択して Enter を押下する。
-- 次のコードを書く。
+- 次のようにコードを書く。
 
   > [myFirstWebComponent.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-2/lwc/myFirstWebComponent/myFirstWebComponent.html)
 

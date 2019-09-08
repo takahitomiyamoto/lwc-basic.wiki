@@ -1,5 +1,60 @@
 # 初級 Lv. 3
 
+さきほど作成したコンポーネントを修正して、データを動的に取得してみましょう。
+
+# 問題
+
+- コンポーネント名: myFirstWebComponent
+- 次のデータを配列で定義してください。
+
+  - 変数名: contacts
+  - 値: 表示している取引先レコードに紐づくすべての取引先責任者レコード
+  - 利用する Apex メソッド: ContactController クラスの getContacts メソッド
+
+- Salesforce のデータベースからデータを取得するためには Apex クラスを書く必要があります。
+
+  - クラス名: ContactController
+
+    - アノテーション: @AuraEnabled(cacheable=true)
+    - 修飾子: public static
+    - 戻り値: List<Contact>
+    - メソッド名: getContacts
+    - 引数: String accountId (取引先 ID)
+    - 内容:
+
+      - 引数に指定した取引先 ID に紐づくすべての取引先責任者レコードを取得する。
+      - 取得する項目: Id, Name, Title
+      - 並び順: Name 昇順
+
+- 既存の取引先にアクセスし、取引先責任者データが動的に取得されることを確認してください。
+
+# 解答
+
+- 次のようにコードを修正する。
+
+  > [myFirstWebComponent.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/lwc/myFirstWebComponent/myFirstWebComponent.html)
+
+  > [myFirstWebComponent.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/lwc/myFirstWebComponent/myFirstWebComponent.js)
+
+  > [myFirstWebComponent.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/lwc/myFirstWebComponent/myFirstWebComponent.js-meta.xml)
+
+- 次のようにコードを書く。
+
+  > [ContactController](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/classes/ContactController.cls)
+
+- それぞれのファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+- コマンドパレットから「SFDX: Open Default Org」を実行する。
+- アプリケーションランチャー > 取引先 をクリックする。
+- いくつか取引先レコードにアクセスする。
+
+  - 例 1: Burlington Textiles Corp of America
+  - 例 2: Edge Communications
+  - 例 3: Pyramid Construction Inc.
+
+- それぞれの取引先責任者データが表示されていることを確認する。
+
+# Open Questions
+
 ---
 
 :point_left:
