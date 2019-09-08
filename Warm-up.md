@@ -18,7 +18,7 @@
 - 格納場所として「force-app/main/default/lwc」を選択して Enter を押下する。
 - 次のコードを書く。
 
-> [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/warm-up/lwc/helloWorld/helloWorld.html)
+  > [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/warm-up/lwc/helloWorld/helloWorld.html)
 
 - ファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
