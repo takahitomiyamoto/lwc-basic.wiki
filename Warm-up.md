@@ -35,6 +35,7 @@
 - 「戻る」をクリックする。
 - 右上に「Hello, World!」と表示されていることを確認する。
 
+![answer_warm-up.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_warm-up.png)
 ---
 
 :point_left:
