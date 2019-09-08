@@ -1,32 +1,35 @@
 # 初級 Lv. 1
 
-さきほど作成したコンポーネントを修正して、
+さきほど作成したコンポーネントを修正してみましょう。
 
 # 問題
 
-- hello.html を次のように修正する。
+- コンポーネント名: helloWorld
+- lightning-card にヘッダーを追加してください。
+  - タイトル: HelloWorld
+  - アイコン名: custom:custom14
+- 「Hello, World!」の周りに余白を追加してください。
+  - 余白をつける方法: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/)
+- 「Hello, World!」の下に入力フォームを追加してください。
+  - 利用するタグ: lightning-input
+  - ラベル: Name
+- 「Hello, World!」の「World」部分を変数にしてください。
+  - 変数名: greeting
+- 入力フォームに文字列を入力するたびにリアルタイムで画面に文字列が表示されるようにしてください。
+  - イベント名: onchange
+  - 関数名: changeHandler
 
-## helloWorld.html
+![answer_beginner-level-1.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_beginner-level-1.png)
 
-```html
-<template>
-  <lightning-card title="HelloWorld" icon-name="custom:custom14">
-    <div class="slds-m-around_medium">
-      <p>Hello, {greeting}!</p>
-      <lightning-input
-        label="Name"
-        value="{greeting}"
-        onchange="{changeHandler}"
-      ></lightning-input>
-    </div>
-  </lightning-card>
-</template>
-```
+# 解答
 
-# 演習問題
+- 次のように修正する。
 
-- https://trailhead.salesforce.com/ja/content/learn/projects/set-up-your-lightning-web-components-developer-tools/create-a-lightning-web-component
-  - myFirstWebComponent
+  > [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-1/lwc/helloWorld/helloWorld.html)
+
+  > [helloWorld.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-1/lwc/helloWorld/helloWorld.js)
+
+  > [helloWorld.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-1/lwc/helloWorld/helloWorld.js-meta.xml)
 
 # 出典
 
