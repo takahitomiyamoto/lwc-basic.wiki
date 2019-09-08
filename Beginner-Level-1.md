@@ -6,16 +6,25 @@
 
 - コンポーネント名: helloWorld
 - lightning-card にヘッダーを追加してください。
+
   - タイトル: HelloWorld
   - アイコン名: custom:custom14
+
 - 「Hello, World!」の周りに余白を追加してください。
+
   - 余白: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
+
 - 「Hello, World!」の下に入力フォームを追加してください。
+
   - 利用するタグ: lightning-input
   - ラベル: Name
+
 - 「Hello, World!」の「World」部分を変数にしてください。
+
   - 変数名: greeting
+
 - 入力フォームに文字列を入力するたびにリアルタイムで画面に文字列が表示されるようにしてください。
+
   - イベント名: onchange
   - 関数名: changeHandler
 
