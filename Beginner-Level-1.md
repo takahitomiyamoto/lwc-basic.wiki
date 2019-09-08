@@ -31,6 +31,11 @@
 
   > [helloWorld.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-1/lwc/helloWorld/helloWorld.js-meta.xml)
 
+- ファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+- コマンドパレットから「SFDX: Open Default Org」を実行する。
+- アプリケーションランチャー > ホーム をクリックする。
+- 期待通りの動きになっていることを確認する。
+
 # 出典
 
 今回の演習問題は、以下のモジュールを題材としています。バッジも獲得できますので、ぜひ挑戦してみてください。
