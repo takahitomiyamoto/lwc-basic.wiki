@@ -33,6 +33,8 @@
 
 # 出典
 
+今回の演習問題は、以下のモジュールを題材としています。バッジも獲得できますので、ぜひ挑戦してみてください。
+
 - [Hello World Lightning Web コンポーネントの作成](https://trailhead.salesforce.com/ja/content/learn/projects/quick-start-lightning-web-components/create-a-hello-world-lightning-web-component)
 
 ---
