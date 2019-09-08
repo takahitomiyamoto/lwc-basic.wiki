@@ -34,122 +34,23 @@
 
 以下の JSON を貼り付けて保存しましょう。
 
-## settings.json
-
-```json
-{
-  "salesforcedx-vscode-apex.enable-semantic-errors": false,
-  "salesforcedx-vscode-apex.enable-sobject-refresh-on-startup": false,
-  "salesforcedx-vscode-core.orgBrowser.enabled": true,
-  "salesforcedx-vscode-core.retrieve-test-code-coverage": true,
-  "salesforcedx-vscode-core.show-cli-success-msg": false,
-  "salesforcedx-vscode-core.telemetry.enabled": false,
-  "salesforcedx-vscode-lightning.activationMode": "autodetect",
-  "salesforcedx-vscode-lightning.showLightningExplorer": true,
-  "apexPMD.enableCache": true,
-  "apexPMD.commandBufferSize": 64,
-  "apexPMD.priorityErrorThreshold": 1,
-  "apexPMD.priorityWarnThreshold": 3,
-  "apexPMD.rulesets": ["default"],
-  "apexPMD.runOnFileOpen": true,
-  "apexPMD.runOnFileSave": true,
-  "apexPMD.showErrors": true,
-  "apexPMD.showStdErr": true,
-  "apexPMD.showStdOut": true,
-  "editor.fontSize": 14,
-  "editor.formatOnSave": true,
-  "editor.minimap.enabled": false,
-  "editor.mouseWheelZoom": true,
-  "editor.renderWhitespace": "all",
-  "editor.tabSize": 2,
-  "editor.suggestSelection": "first",
-  "files.trimTrailingWhitespace": true,
-  "git.autofetch": true,
-  "git.confirmSync": false,
-  "window.zoomLevel": 0,
-  "workbench.colorTheme": "Codey Midnight",
-  "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
-  "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
-  "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  },
-  "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
-}
-```
+> [settings.json](https://github.com/takahitomiyamoto/lwc-basic/blob/master/settings.json)
 
 # Prettier 設定
 
 「VSCodeQuickstart」プロジェクトのルートに既に自動生成されているファイルの中身を以下で置き換えましょう。
 
-## .prettierrc
+> [.prettierrc](https://github.com/takahitomiyamoto/lwc-basic/blob/master/.prettierrc)
 
-```json
-{
-  "printWidth": 80,
-  "tabWidth": 2,
-  "useTabs": false,
-  "semi": true,
-  "singleQuote": true,
-  "quoteProps": "as-needed",
-  "jsxSingleQuote": true,
-  "trailingComma": "none",
-  "bracketSpacing": false,
-  "jsxBracketSameLine": false,
-  "arrowParens": "always",
-  "htmlWhitespaceSensitivity": "css",
-  "endOfLine": "auto",
-  "overrides": [
-    {
-      "files": "**/lwc/**/*.html",
-      "options": { "parser": "lwc" }
-    },
-    {
-      "files": "*.{cmp,page,component}",
-      "options": { "parser": "html" }
-    }
-  ]
-}
-```
-
-## .prettierignore
-
-```
-# List files or directories below to ignore them when running prettier
-# More information: https://prettier.io/docs/en/ignore.html
-#
-
-**/staticresources/**
-.sfdx
-```
+> [.prettierignore](https://github.com/takahitomiyamoto/lwc-basic/blob/master/.prettierignore)
 
 # ESLint 設定
 
 「VSCodeQuickstart」プロジェクトのルートには存在していないので、次のファイルを新規作成しましょう。
 
-## .eslintrc.json ファイル
+> [.eslintrc.json](https://github.com/takahitomiyamoto/lwc-basic/blob/master/.eslintrc.json)
 
-```json
-{
-  "extends": ["@salesforce/eslint-config-lwc/recommended"]
-}
-```
-
-## .eslintignore ファイル
-
-```
-**/lwc/**/*.css
-**/lwc/**/*.html
-**/lwc/**/*.json
-**/lwc/**/*.svg
-**/lwc/**/*.xml
-.sfdx
-```
+> [.eslintignore](https://github.com/takahitomiyamoto/lwc-basic/blob/master/.eslintignore)
 
 ---
 
