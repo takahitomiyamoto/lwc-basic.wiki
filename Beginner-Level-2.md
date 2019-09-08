@@ -6,9 +6,12 @@
 
 - コンポーネント名: myFirstWebComponent
 - lightning-card にヘッダーを追加してください。
+
   - タイトル: ContactInformation
   - アイコン名: custom:custom14
+
 - 次のデータを配列で定義してください。
+
   - レコード変数: contacts
 
 | Id  | Name          | Title             |
@@ -18,7 +21,9 @@
 | 3   | Jennifer Wu   | CEO               |
 
 - 定義したデータを反復処理で表示させてください。周りに余白も追加してください。
+
   - 余白: [slds-m-around_medium](https://lightningdesignsystem.com/utilities/margin/#Location-Around)
+
 - 表示例:
 
 ```csv
@@ -28,6 +33,7 @@ Jennifer Wu, CEO
 ```
 
 - 取引先レコードを新規作成し、そのレコードページの右上に配置してください。
+
   - 取引先名: Component Developers
 
 ![answer_beginner-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_beginner-level-2.png)
@@ -51,7 +57,9 @@ Jennifer Wu, CEO
 - アプリケーションランチャー > 取引先 をクリックする。
 - 「新規」をクリックする。
 - データを入力して「保存」をクリックする。
+
   - 取引先名: Component Developers
+
 - 歯車アイコン > 編集ページ をクリックする。
 - 左のペインから「myFirstWebComponent」を右上にドラッグする。
 - 「保存」 > 「有効化」 > 「組織のデフォルトとして割り当て」 をクリックする。
