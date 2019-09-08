@@ -8,7 +8,7 @@
 - 「Hello, World!」と表示する LWC を作成してください。
 - ホームページの右上に配置してください。
 
-![answer_warm-up.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_warm-up.png)
+![answer_warm-up.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_warm-up.png)
 
 # 解答
 

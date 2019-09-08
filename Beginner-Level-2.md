@@ -23,7 +23,7 @@
   - イベント名: onchange
   - 関数名: changeHandler
 
-![answer_beginner-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/public/answer/answer_beginner-level-2.png)
+![answer_beginner-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_beginner-level-2.png)
 
 # 解答
 
