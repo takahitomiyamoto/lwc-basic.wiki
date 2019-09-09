@@ -60,7 +60,10 @@
 
 # Discussions
 
-1. recordId に @api が付与されています。なぜでしょうか。
+myFirstWebComponent.js にて recordId に @api がついています。
+
+1. recordId とは何でしょうか。
+1. @api ではなく @track ではいけないのでしょうか。
 
 ---
 
