@@ -52,7 +52,7 @@ Jennifer Wu, CEO
 
   > [myFirstWebComponent.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-2/lwc/myFirstWebComponent/myFirstWebComponent.js-meta.xml)
 
-- ファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+- ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
 - アプリケーションランチャー > 取引先 をクリックする。
 - 「新規」をクリックする。

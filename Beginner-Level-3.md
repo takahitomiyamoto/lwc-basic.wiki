@@ -5,13 +5,16 @@
 # 問題
 
 - コンポーネント名: myFirstWebComponent
-- 次のデータを配列で定義してください。
+- 表示している取引先レコードに紐づくすべての取引先責任者レコードを変数として定義してください。
 
   - 変数名: contacts
-  - 値: 表示している取引先レコードに紐づくすべての取引先責任者レコード
-  - 利用する Apex メソッド: ContactController クラスの getContacts メソッド
+  - アノテーション: @wire
+  - 利用する Apex
 
-- Salesforce のデータベースから異なるオブジェクトデータを取得するためには Apex クラスを書く必要があります。
+    - メソッド: ContactController クラスの getContacts
+    - 引数: @api recordId
+
+- Salesforce のデータベースから異なるオブジェクトのデータを取得するために Apex クラスを書いてください。
 
   - クラス名: ContactController
 
@@ -28,6 +31,8 @@
 
 - 既存の取引先にアクセスし、取引先責任者データが動的に取得されることを確認してください。
 
+![answer_beginner-level-3.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_beginner-level-3.png)
+
 # 解答
 
 - 次のようにコードを修正する。
@@ -42,7 +47,7 @@
 
   > [ContactController](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/classes/ContactController.cls)
 
-- それぞれのファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+- それぞれのファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
 - アプリケーションランチャー > 取引先 をクリックする。
 - いくつか取引先レコードにアクセスする。

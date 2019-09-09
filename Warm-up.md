@@ -20,7 +20,7 @@
 
   > [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/warm-up/lwc/helloWorld/helloWorld.html)
 
-- ファイル内で右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+- ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
 - アプリケーションランチャー > ホーム をクリックする。
 - 歯車アイコン > 編集ページ をクリックする。
