@@ -45,7 +45,7 @@
 
 - 次のようにコードを書く。
 
-  > [ContactController](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/classes/ContactController.cls)
+  > [ContactController.cls](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/beginner-level-3/classes/ContactController.cls)
 
 - それぞれのファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
