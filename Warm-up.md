@@ -19,6 +19,7 @@
 - 次のコードを書く。
 
   > [helloWorld.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/warm-up/lwc/helloWorld/helloWorld.html)
+
   > [helloWorld.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/warm-up/lwc/helloWorld/helloWorld.js-meta.xml)
 
 - ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
