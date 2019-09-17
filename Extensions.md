@@ -36,7 +36,7 @@
 
 > [settings.json](https://github.com/takahitomiyamoto/lwc-basic/blob/master/settings.json)
 
-# Prettier 設定
+# 【オプション】 Prettier 設定
 
 「VSCodeQuickstart」プロジェクトのルートに既に自動生成されているファイルの中身を以下で置き換えましょう。
 
@@ -44,7 +44,7 @@
 
 > [.prettierignore](https://github.com/takahitomiyamoto/lwc-basic/blob/master/.prettierignore)
 
-# ESLint 設定
+# 【オプション】 ESLint 設定
 
 「VSCodeQuickstart」プロジェクトのルートには存在していないので、次のファイルを新規作成しましょう。
 
