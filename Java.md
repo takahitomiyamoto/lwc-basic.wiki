@@ -7,6 +7,8 @@ Apex コードの入力補完など、Apex に関する拡張機能を使うた�
 
 ## settings.json の例
 
+下記のように 1 行追加してください。
+
 ### MacOS
 
 ```json
