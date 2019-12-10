@@ -1,13 +1,6 @@
-- [Developer edition 環境](https://github.com/takahitomiyamoto/lwc-basic/wiki/Developer-Edition)
+1. [Developer edition 環境](https://github.com/takahitomiyamoto/lwc-basic/wiki/Developer-Edition)
 
-# Trailhead
-
-次の単元を通して、Trailhead のアカウントを準備しましょう。
-すでに持っている場合は、次のセクションへ。
-
-- [Trailhead の使用開始](https://trailhead.salesforce.com/ja/content/learn/modules/trailhead_basics/get-started-with-trailhead)
-
-最後に Quiz があるので理解度をチェックしてみてください。
+1. [Trailhead](https://github.com/takahitomiyamoto/lwc-basic/wiki/Trailhead)
 
 # Salesforce IDE（統合開発環境）
 
