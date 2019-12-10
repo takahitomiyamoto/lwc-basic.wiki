@@ -75,5 +75,5 @@ myFirstWebComponent.js にて recordId に @api がついています。
 :point_left:
 [前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-2)
 |
-[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Next-Step)
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Intermediate-Level-1)
 :point_right:
