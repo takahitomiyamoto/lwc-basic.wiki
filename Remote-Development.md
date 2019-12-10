@@ -1,6 +1,8 @@
 # 【オプション】 Remote Development
 
-ここまでお疲れ様でした。実は、VS Code の Remote Development 機能を使うことで、ここまでの作業はほぼ自動で行うことができます。
+ここまでお疲れ様でした。いよいよコードを書きはじめます！
+
+実は、VS Code の Remote Development 機能を使うことで、ここまでの作業はほぼ自動で行うことができます。
 興味があれば後日ぜひチャレンジしてみてください。
 
 - [Salesforce DX Project Template for Remote Development on VS Code](https://github.com/takahitomiyamoto/vscode-remote-sfdx-project/blob/master/README.md)
