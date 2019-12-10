@@ -4,6 +4,8 @@
 
 1. [Salesforce IDE（統合開発環境）](https://github.com/takahitomiyamoto/lwc-basic/wiki/Salesforce-IDE)
 
+1. [Extensions](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
+
 ---
 
 :point_left:

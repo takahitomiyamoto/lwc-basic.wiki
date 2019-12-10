@@ -22,7 +22,6 @@
 | 15  |      | [Output Colorizer](https://marketplace.visualstudio.com/items?itemName=IBM.output-colorizer)                   | ログに色付けしてくれる                               |
 | 16  |      | [Path Autocomplete](https://marketplace.visualstudio.com/items?itemName=ionutvmi.path-autocomplete)            | モジュールのインポートを入力補完してくれる           |
 | 17  |      | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv)                     | CSV のカラムごとに色付けしてくれる                   |
-| 18  |      | [XML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml)                                   | XML のタグを入力補完してくれる                       |
 
 # ユーザ設定
 
