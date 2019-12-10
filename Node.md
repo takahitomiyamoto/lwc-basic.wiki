@@ -31,6 +31,7 @@ npm -v
 
 ```sh
 npm install --save-dev --save-exact \
+@prettier/plugin-xml \
 @salesforce/eslint-config-lwc \
 eslint \
 husky \
