@@ -1,5 +1,8 @@
 - [Home](https://github.com/takahitomiyamoto/lwc-basic/wiki)
   - [Prerequisite](https://github.com/takahitomiyamoto/lwc-basic/wiki/Prerequisite)
+    - [Developer Edition](https://github.com/takahitomiyamoto/lwc-basic/wiki/Developer-Edition)
+    - [Trailhead](https://github.com/takahitomiyamoto/lwc-basic/wiki/Trailhead)
+    - [Salesforce IDE](https://github.com/takahitomiyamoto/lwc-basic/wiki/Salesforce-IDE)
     - [Extensions](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
     - [Java](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
     - [Node](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
