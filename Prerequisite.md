@@ -6,6 +6,12 @@
 
 1. [Extensions](https://github.com/takahitomiyamoto/lwc-basic/wiki/Extensions)
 
+1. [Java](https://github.com/takahitomiyamoto/lwc-basic/wiki/Java)
+
+1. [Node](https://github.com/takahitomiyamoto/lwc-basic/wiki/Node)
+
+1. [Remote Development](https://github.com/takahitomiyamoto/lwc-basic/wiki/Remote-Development)
+
 ---
 
 :point_left:
