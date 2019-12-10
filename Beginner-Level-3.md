@@ -58,12 +58,17 @@
 
 - それぞれの取引先責任者データが表示されていることを確認する。
 
-# Discussions
+# Open Questions
 
 myFirstWebComponent.js にて recordId に @api がついています。
 
 1. recordId とは何でしょうか。
 1. @api ではなく @track ではいけないのでしょうか。
+
+# Hints
+
+1. recordId を削除してみましょう。何が起こりますか？
+1. @api の部分を @track に変えてみましょう。何が起こりますか？
 
 ---
 

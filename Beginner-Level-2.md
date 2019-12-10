@@ -74,9 +74,16 @@ myFirstWebComponent.js にて contacts に @track がついています。
 1. 仮に @track を外しても特に問題なく動作します。なぜでしょうか？
 1. 今回はあえて @track がついています。なぜだと思いますか？
 
+# Hints
+
+@track について知りたいかた、こちらをお読みください。
+
+- [Tracked Properties](https://developer.salesforce.com/docs/component-library/documentation/lwc/lwc.js_props_private_reactive)
+- [Private Properties](https://developer.salesforce.com/docs/component-library/documentation/lwc/lwc.js_props_private)
+
 # 出典
 
-今回の演習問題は、以下のモジュールを題材としています。バッジも獲得できますので、ぜひ挑戦してみてください。
+今回の演習問題は、以下のモジュールを題材としています。バッジも獲得できますので、今度ぜひ挑戦してみてください。
 
 - [Lightning Web コンポーネントを作成する](https://trailhead.salesforce.com/ja/content/learn/projects/set-up-your-lightning-web-components-developer-tools/create-a-lightning-web-component)
 
