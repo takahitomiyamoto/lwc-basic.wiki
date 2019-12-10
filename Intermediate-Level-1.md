@@ -4,11 +4,21 @@ LWC のサンプルアプリの最高傑作といっても過言ではない、 
 
 ## ダウンロード準備
 
-わかりやすい場所に「trailheadapps」フォルダを作成します。
+わかりやすい場所に「trailheadapps」フォルダを作成し、そこへ移動しましょう。
 
-> 例: /Users/xxxxx/Documents/github/trailheadapps
+```sh
+# 例
+mkdir /Users/xxxxx/Documents/github/trailheadapps
+cd /Users/xxxxx/Documents/github/trailheadapps
+```
 
 ## ダウンロード
+
+GitHub からリポジトリをクローンします。
+
+```sh
+git clone https://github.com/trailheadapps/lwc-recipes.git
+```
 
 ## デプロイ
 
