@@ -1,3 +1,7 @@
+# 事前準備
+
+実は、最初の難関はここにあります。ここで挫折するかたが多いですので、じっくり取り組みましょう。
+
 1. [Developer edition 環境](https://github.com/takahitomiyamoto/lwc-basic/wiki/Developer-Edition)
 
 1. [Trailhead](https://github.com/takahitomiyamoto/lwc-basic/wiki/Trailhead)
