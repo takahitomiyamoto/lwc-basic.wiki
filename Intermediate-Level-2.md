@@ -7,7 +7,7 @@ Recipes のコードを参考にして、複数の入力値をもとに結果を
 - コンポーネント名: bmiCalcurator
 - 身長(cm) と体重(kg) を入力して「計算」ボタンをクリックすると、BMI 値を表示する LWC を作成してください。
 - ホームページの右上に配置してください。
-- 参考にするコンポーネント: Misc タブ > MiscSharedJavaScript コンポーネント
+- 参考にする Recipes コンポーネント: Misc タブ > MiscSharedJavaScript コンポーネント
 
 ![answer_intermediate-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_intermediate-level-2.png)
 
