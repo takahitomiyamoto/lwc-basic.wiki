@@ -21,6 +21,10 @@ Recipes のコードを参考にして、複数の入力値をもとに結果を
 
   > [bmiCalcurator.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-2/lwc/bmiCalcurator/bmiCalcurator.html)
 
+  > [bmiCalcurator.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-2/lwc/bmiCalcurator/bmiCalcurator.js)
+
+  > [bmiCalcurator.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-2/lwc/bmiCalcurator/bmiCalcurator.js-meta.xml)
+
 - ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
 - アプリケーションランチャー > ホーム をクリックする。
