@@ -42,10 +42,15 @@ Recipes のコードを参考にして、入力値をもとにレコードを検
 - 「保存」 > 「有効化」 > 「組織のデフォルトとして割り当て」 > 「保存」をクリックする。
 - 「戻る」をクリックする。
 - 右上に当該のコンポーネントがと表示されていることを確認する。
+- 何か文字列を入力して「検索」ボタンをクリックし、商談レコードが検索されることを確認する。
 
 # Open Questions
 
+- 表示結果をもっと見やすくするにはどうすればいいでしょうか。可能であれば実装してみましょう。
+
 # Hints
+
+- [表形式](https://developer.salesforce.com/docs/component-library/bundle/lightning-datatable/example)、あるいは [タイル形式](https://developer.salesforce.com/docs/component-library/bundle/lightning-tile/example) が見やすいかもしれません。
 
 ---
 
