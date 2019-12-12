@@ -28,11 +28,11 @@ Recipes のコードを参考にして、入力値をもとにレコードを検
 - 格納場所として「force-app/main/default/lwc」を選択して Enter を押下する。
 - 次のコードを書く。
 
-  > [opportunitySearch.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/bmiCalcurator/opportunitySearch.html)
+  > [opportunitySearch.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/opportunitySearch/opportunitySearch.html)
 
-  > [opportunitySearch.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/bmiCalcurator/opportunitySearch.js)
+  > [opportunitySearch.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/opportunitySearch/opportunitySearch.js)
 
-  > [opportunitySearch.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/bmiCalcurator/opportunitySearch.js-meta.xml)
+  > [opportunitySearch.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/intermediate-level-3/lwc/opportunitySearch/opportunitySearch.js-meta.xml)
 
 - ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
