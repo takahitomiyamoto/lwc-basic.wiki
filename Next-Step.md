@@ -1,3 +1,7 @@
+お疲れ様でした。これで LWC による開発のスタートラインに立てましたね。以下のコンテンツを参考に、引き続きスキルアップしていきましょう。
+
+Always Be Learning!!
+
 # Trailhead
 
 - [Trailhead の使用開始](https://trailhead.salesforce.com/ja/content/learn/modules/trailhead_basics/get-started-with-trailhead)
