@@ -44,7 +44,7 @@ Recipes のコードを参考にして、複数の入力値をもとに結果を
 - 0 を入力できないようにする。
 - 正数を入力しないと「計算」ボタンをクリックできないようにする。
 - 0 を入力して「計算」ボタンをクリックすると、ユーザフレンドリーなエラーメッセージを表示する。
-- 参考: https://developer.salesforce.com/docs/component-library/bundle/lightning-input/documentation
+- 【参考】 https://developer.salesforce.com/docs/component-library/bundle/lightning-input/documentation
 
 ---
 
