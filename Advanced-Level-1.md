@@ -7,6 +7,7 @@
 - [中級 Lv. 3](https://github.com/takahitomiyamoto/lwc-basic/wiki/Intermediate-Level-3) のコンポーネント opportunitySearch を、検索条件コンポーネントと検索結果コンポーネントに分割してください。
   - 検索条件コンポーネント: opportunitySearchBar
   - 検索条件コンポーネント: opportunitySearchResult
+- opportunitySearch が親コンポーネントで、opportunitySearchBar と opportunitySearchResult が子コンポーネントとなるイメージです。
 
 # Hints
 
