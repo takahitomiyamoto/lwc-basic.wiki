@@ -9,7 +9,7 @@
   - [中級 Lv. 2](https://github.com/takahitomiyamoto/lwc-basic/wiki/Intermediate-Level-2)
   - [中級 Lv. 3](https://github.com/takahitomiyamoto/lwc-basic/wiki/Intermediate-Level-3)
 - 上級
-  - [上級 Lv. 1](https://github.com/takahitomiyamoto/lwc-basic/wiki/Advanced-Level-1) _(現在工事中です。お楽しみに。)_
+  - [上級 Lv. 1](https://github.com/takahitomiyamoto/lwc-basic/wiki/Advanced-Level-1)
   - [上級 Lv. 2](https://github.com/takahitomiyamoto/lwc-basic/wiki/Advanced-Level-2) _(現在工事中です。お楽しみに。)_
   - [上級 Lv. 3](https://github.com/takahitomiyamoto/lwc-basic/wiki/Advanced-Level-3) _(現在工事中です。お楽しみに。)_
 
