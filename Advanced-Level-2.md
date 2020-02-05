@@ -4,7 +4,7 @@
 
 Spring '20 のリリースで、LWC をローカルサーバで動かすことが可能になりました。正式にはまだベータですが、早速試してみましょう。これまでに開発してきた LWC がローカルサーバで動くかどうか確認してください。
 
-# Hints
+## Hints
 
 > https://releasenotes.docs.salesforce.com/ja-jp/spring20/release-notes/rn_lwc_local_dev.htm
 
@@ -29,7 +29,7 @@ sfdx force:lightning:lwc:start
 
 ![answer_advanced-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_advanced-level-2.png)
 
-# Open Questions
+## Open Questions
 
 - コンポーネントを 1 つずつ見ていくと、データが表示されていないものがあるはずです。原因は何でしょうか。
 - コンポーネントを 1 つずつ見ていくと、エラーが発生しているものがあるはずです。原因は何でしょうか。
