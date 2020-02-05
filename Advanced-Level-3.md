@@ -4,7 +4,7 @@
 
 LWC のテストコードを書いてみましょう。Apex コードと違い、JacaScript コードにはテストカバレッジの制約はありませんが、
 品質のよいコードを書くためにテストコードは重要です。
-まずは LWC Recipes の `hello` コンポーネントに対するテストコードを書いてみましょう。
+まずは `helloWorld` コンポーネントに対するテストコードを書いてみましょう。
 
 ## Hints
 
@@ -44,6 +44,15 @@ npm run test:unit:jest
 ### テスト実行結果の確認
 
 ```
+# 例
 Test Suites: 7 failed, 60 passed, 67 total
 Tests:       12 failed, 140 passed, 152 total
 ```
+
+---
+
+:point_left:
+[前に戻る](https://github.com/takahitomiyamoto/lwc-basic/wiki/Advanced-Level-2)
+|
+[次に進む](https://github.com/takahitomiyamoto/lwc-basic/wiki/Next-Step)
+:point_right:
