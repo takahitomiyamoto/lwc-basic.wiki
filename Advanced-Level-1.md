@@ -42,6 +42,15 @@
   > [opportunitySearchResult.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/advanced-level-1/lwc/opportunitySearchResult/opportunitySearchResult.js-meta.xml)
 
 - ファイルに対して右クリック > 「SFDX: Deploy This Source to Org」をクリックする。
+
+- 次のコードを書く。
+
+  > [opportunitySearch.html](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/advanced-level-1/lwc/opportunitySearch/opportunitySearch.html)
+
+  > [opportunitySearch.js](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/advanced-level-1/lwc/opportunitySearch/opportunitySearch.js)
+
+  > [opportunitySearch.js-meta.xml](https://github.com/takahitomiyamoto/lwc-basic/blob/master/force-app/main/advanced-level-1/lwc/opportunitySearch/opportunitySearch.js-meta.xml)
+
 - コマンドパレットから「SFDX: Open Default Org」を実行する。
 - アプリケーションランチャー > ホーム をクリックする。
 - 右上に当該のコンポーネントがと表示されていることを確認する。
