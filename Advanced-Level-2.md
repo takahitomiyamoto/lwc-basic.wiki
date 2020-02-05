@@ -29,6 +29,10 @@ sfdx force:lightning:lwc:start
 
 ![answer_advanced-level-2.png](https://raw.githubusercontent.com/takahitomiyamoto/lwc-basic/master/asset/answer/answer_advanced-level-2.png)
 
+# Open Questions
+
+- コンポーネントを 1 つずつ見ていくと、エラーが発生しているものがいくつかあるはずです。原因は何でしょうか。
+
 ---
 
 :point_left:
