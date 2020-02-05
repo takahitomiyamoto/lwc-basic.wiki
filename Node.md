@@ -31,9 +31,14 @@ npm -v
 
 ```sh
 npm install --save-dev --save-exact \
+@babel/core \
+@babel/register \
 @prettier/plugin-xml \
 @salesforce/eslint-config-lwc \
+babel-preset-env \
 eslint \
+gulp \
+gulp-shell \
 husky \
 lint-staged \
 prettier \
