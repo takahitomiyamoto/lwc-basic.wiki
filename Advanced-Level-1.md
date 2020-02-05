@@ -64,7 +64,7 @@
 
 # Hints
 
-- [Navigation](https://developer.salesforce.com/docs/component-library/bundle/lightning-navigation/documentation) が参考になります。
+- LWC Recipes > Navigation タブからサンプルが見られます。
 
 ---
 
