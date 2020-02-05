@@ -35,12 +35,15 @@ package.json の scripts に以下のコードを追加しましょう。
   ...
 ```
 
-### テスト実行 1 回目
+### テスト実行
 
 ```sh
 npm run test:unit:jest
 ```
 
-テストコードがないためエラーで終了します。
+### テスト実行結果の確認
 
-### テスト実行 2 回目
+```
+Test Suites: 7 failed, 60 passed, 67 total
+Tests:       12 failed, 140 passed, 152 total
+```
