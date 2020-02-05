@@ -58,6 +58,14 @@
 - 右上に当該のコンポーネントがと表示されていることを確認する。
 - 何か文字列を入力して「検索」ボタンをクリックし、商談レコードが検索されることを確認する。
 
+# Open Questions
+
+- 表示結果の商談名をクリックするとそのレコードの詳細ページへ遷移するようにしたい場合、どのようなコードを書けばよいでしょうか。
+
+# Hints
+
+- [Navigation](https://developer.salesforce.com/docs/component-library/bundle/lightning-navigation/documentation) が参考になります。
+
 ---
 
 :point_left:
