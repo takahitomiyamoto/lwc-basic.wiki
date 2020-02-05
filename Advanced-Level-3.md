@@ -2,9 +2,7 @@
 
 ## 問題
 
-LWC のテストコードを書いてみましょう。Apex コードと違い、JacaScript コードにはテストカバレッジの制約はありませんが、
-品質のよいコードを書くためにテストコードは重要です。
-まずは `helloWorld` コンポーネントに対するテストコードを書いてみましょう。
+LWC のテストコードを実行してみましょう。Apex コードと違い、JacaScript コードにはテストカバレッジの制約はありませんが、品質のよいコードを書くためにテストコードは重要です。
 
 ## Hints
 
@@ -48,6 +46,10 @@ npm run test:unit:jest
 Test Suites: 7 failed, 60 passed, 67 total
 Tests:       12 failed, 140 passed, 152 total
 ```
+
+### エラーを修正する
+
+:construction: 更新中です :construction:
 
 ---
 
