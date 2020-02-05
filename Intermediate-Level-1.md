@@ -69,6 +69,11 @@ sfdx force:org:open -u <Trailhead Playground のエイリアス名>
 このアプリは汎用性が高いため、今後新たに LWC のコードを書こうと思ったときにはこのアプリを参考してください。
 開発効率がアップします。
 
+## トラブルシュート
+
+[Beginner Lv.3](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-3) で作成した `ContactController.cls` と LWC Recipes の `ContactController.cls` の名前が同じだったため、上書きされてしました。
+`ContactController.cls`を開き、一番下へ[Beginner Lv.3](https://github.com/takahitomiyamoto/lwc-basic/wiki/Beginner-Level-3) で作成したメソッド `getContacts` を追加して、再デプロイしましょう。
+
 ---
 
 :point_left:
