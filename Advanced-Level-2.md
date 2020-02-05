@@ -6,7 +6,7 @@ Spring '20 のリリースで、LWC をローカルサーバで動かすこと�
 
 ## Hints
 
-> https://releasenotes.docs.salesforce.com/ja-jp/spring20/release-notes/rn_lwc_local_dev.htm
+> [Lightning Web コンポーネントのローカル開発による生産性の向上 (ベータ)](https://releasenotes.docs.salesforce.com/ja-jp/spring20/release-notes/rn_lwc_local_dev.htm)
 
 ## 解答
 

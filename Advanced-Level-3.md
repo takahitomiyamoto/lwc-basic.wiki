@@ -1,1 +1,36 @@
 # 上級 Lv. 3
+
+## 問題
+
+LWC のテストコードを書いてみましょう。Apex コードと違い、JacaScript コードにはテストカバレッジの制約はありませんが、
+品質のよいコードを書くためにテストコードは重要です。
+まずは LWC Recipes の `hello` コンポーネントに対するテストコードを書いてみましょう。
+
+## Hints
+
+> [Test Lightning Web Components](https://developer.salesforce.com/docs/component-library/documentation/lwc/lwc.testing)
+
+## 解答
+
+### sfdx-lwc-jest のインストール
+
+```sh
+npm install --save-dev --save-exact @salesforce/sfdx-lwc-jest
+```
+
+### npm script の追加
+
+package.json の scripts に以下のコードを追加しましょう。
+
+```json
+{
+  ...
+  "scripts": {
+    ...
+    "test:unit:jest": "sfdx-lwc-jest",
+    "test:unit:watch": "sfdx-lwc-jest --watch",
+    "test:unit:debug": "sfdx-lwc-jest --debug",
+    ...
+  },
+  ...
+```
